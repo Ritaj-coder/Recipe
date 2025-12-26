@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+   --font-pacifico: "Edu NSW ACT Cursive", cursive;
+
+}
